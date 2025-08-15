@@ -1,0 +1,98 @@
+/* Body */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: linear-gradient(120deg, #f0f0f0, #c0c0c0);
+    color: #333;
+    text-align: center;
+}
+
+/* Header */
+header {
+    background: #222;
+    color: white;
+    padding: 20px;
+}
+
+/* Navigation */
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 15px 5%; /* 10% → 5% to fix overflow */
+    background: #222;
+    display: flex;
+
+    /* justify-content:center;  */
+    /* justify-content:center ; logo left, menu right */
+    align-items: center;
+    box-sizing: border-box; /* prevent width overflow */
+    z-index: 100;
+}
+
+.navbar .logo img {
+    height: 50px;
+}
+
+.navbar ul {
+    display: flex;
+    list-style: none;
+    gap: 20px; /* space between menu items */
+    margin: 0;
+    padding: 0;
+}
+
+.navbar ul li {
+    margin: 0; /* remove extra spacing */
+}
+
+.navbar ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s;
+    white-space: nowrap
+
+}
+/* Hero Section */
+.hero {
+    padding: 80px;
+}
+.hero img {
+    width: 150px;
+    border-radius: 50%;
+    border: 3px solid #555;
+    /* padding-top: 80%; */
+}
+.hero h2 {
+    margin-top: 20px;
+}
+.hero p {
+    max-width: 600px;
+    margin: auto;
+    font-size: 16px;
+}
+
+/* Social Links */
+.social-links {
+    margin: 30px 0;
+}
+.social-links a {
+    color: #333;
+    margin: 0 10px;
+    font-size: 30px;
+    transition: transform 0.3s, color 0.3s;
+}
+.social-links a:hover {
+    transform: scale(1.2);
+    color: #ff9800;
+}
+
+/* Footer */
+footer {
+    background: #222;
+    color: white;
+    padding: 15px;
+    margin-top: 30px;
+}
